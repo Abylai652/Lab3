@@ -1,0 +1,83 @@
+/* ===== Задание 1: единицы измерения ===== */
+.container {
+    width: 80%;
+    border: 2px solid black;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.px-text {
+    font-size: 16px;
+}
+
+.em-text {
+    font-size: 1.5em;
+}
+
+.rem-text {
+    font-size: 1.5rem;
+}
+
+/* ===== Задание 2: цветовые модели ===== */
+.color {
+    padding: 10px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.hex {
+    background-color: #3498db;
+}
+
+.rgb {
+    background-color: rgb(46, 204, 113);
+}
+
+.rgba {
+    background-color: rgba(231, 76, 60, 0.6);
+}
+
+/* ===== Задание 3: block / inline ===== */
+.inline-to-block {
+    display: block;
+    border: 1px solid black;
+    margin-bottom: 5px;
+}
+
+.block-to-inline {
+    display: inline;
+    background-color: #ddd;
+}
+
+/* ===== Задание 5: hover / focus ===== */
+.form-mini input:focus {
+    border: 2px solid blue;
+}
+
+.form-mini button:hover {
+    background-color: orange;
+}
+
+/* ===== Задание 6: first / last ===== */
+.list li:first-child {
+    color: green;
+    font-weight: bold;
+}
+
+.list li:last-child {
+    color: red;
+    font-weight: bold;
+}
+
+/* ===== Задание 7: комбинация ===== */
+.combo a:hover {
+    color: purple;
+}
+
+.combo:hover p:first-child {
+    background-color: #f0f0f0;
+}
+
+.combo p:last-child:focus {
+    background-color: yellow;
+}
